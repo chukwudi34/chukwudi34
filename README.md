@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Chukwudi Nwafor
 
-### The Standout Dev | Educating Developers to Excel in Their Craft
+### The Standout Dev  |  Educating Developers to Excel in Their Craft
 
 I'm a Software Engineer passionate about building secure, scalable applications and exploring the security challenges of modern AI systems.
 
